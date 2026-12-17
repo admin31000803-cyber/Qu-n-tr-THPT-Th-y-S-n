@@ -1,0 +1,8 @@
+{
+  "name": "Sắp Xếp Phòng Thi THPT",
+  "description": "Hệ thống quản lý danh sách thí sinh, sắp xếp phòng thi THPT và nhập xuất dữ liệu Excel chuyên nghiệp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
